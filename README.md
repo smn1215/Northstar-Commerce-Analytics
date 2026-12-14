@@ -4,8 +4,6 @@ An end-to-end Power BI project: six raw CSVs → Power Query cleaning → star-s
 
 > **All data in this repository is synthetic.** Northstar Commerce is a fictional omnichannel retailer (Online, Retail and Partner channels, five regions, Jan 2025 – Jun 2026).
 
-![Executive Overview](images/01-executive-overview.png)
-
 ## The business problem
 
 Leadership at Northstar receives separate spreadsheets from Sales, Finance and Operations, so KPI definitions drift and month-end reporting is slow. The goal was one governed model and one report that answers:
@@ -48,10 +46,6 @@ Every figure above is reproduced independently from the raw CSVs. See [`docs/KPI
 | **Regional Performance** | Revenue vs target and achievement by region |
 | **Customer Detail** (hidden) | Drill-through target showing one customer's orders |
 
-![Sales & Customer](images/02-sales-customer.png)
-![Product & Returns](images/03-product-returns.png)
-![Regional Performance](images/04-regional-performance.png)
-
 ## Data preparation (Power Query)
 
 Raw files were deliberately messy. Cleaning rules applied:
@@ -76,13 +70,9 @@ Star schema with single-direction relationships:
 - **Security bridge:** `region_security`
 - **Measures table:** `_Measures`
 
-![Data model](images/05-data-model.png)
-
 ## Security
 
 Dynamic row-level security: the `region_security` table maps a user's email to a region, and a role filters it with `[UserEmail] = USERPRINCIPALNAME()`. Verified with *View as role* for `north_manager@example.com`, which shows North only.
-
-![RLS test](images/06-rls-north-manager.png)
 
 Dynamic RLS was chosen over static roles so that adding or moving a manager is a data change, not a model change.
 
@@ -102,7 +92,6 @@ Revenue is net of discount (`Quantity × UnitPrice × (1 − DiscountPct)`); gro
 ├── README.md
 ├── Northstar_Commerce_Analytics.pbix
 ├── data/                  # synthetic source CSVs (6 files)
-├── images/                # report screenshots
 └── docs/
     ├── ARCHITECTURE.md    # model design, assumptions, decisions
     └── KPI_VALIDATION.md  # Power BI totals vs independent calculation
