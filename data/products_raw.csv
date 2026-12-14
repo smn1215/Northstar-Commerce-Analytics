@@ -1,0 +1,121 @@
+ProductID,ProductName,Category,Subcategory,StandardCost,ListPrice
+P0001,Product 001,Electronics,Plus,379.9,557.68
+P0002,Product 002,Accessories,Plus,119.84,220.64
+P0003,Product 003,Office,Plus,417.35,822.97
+P0004,Product 004,Electronics,Pro,452.98,983.4
+P0005,Product 005,Electronics ,Premium,90.93,186.45
+P0006,Product 006,Electronics,Premium,356.76,475.14
+P0007,Product 007,Office,Premium,234.47,340.2
+P0008,Product 008,Electronics,Pro,460.13,807.58
+P0009,Product 009,Accessories,Plus,246.33,368.19
+P0010,Product 010,Accessories,Pro,194.41,245.67
+P0011,Product 011,Electronics,Core,152.93,300.82
+P0012,Product 012,Software,Premium,452.58,719.55
+P0013,Product 013,Software,Pro,119.28,156.59
+P0014,Product 014,Electronics,Core,415.24,719.77
+P0015,Product 015,Software,Plus,103.54,225.55
+P0016,Product 016,Home,Plus,324.55,614.9
+P0017,Product 017,Accessories,Plus,229.92,322.08
+P0018,Product 018,Electronics,Core,59.47,103.39
+P0019,Product 019,Accessories,Core,69.96,147.38
+P0020,Product 020,Accessories,Plus,146.5,190.67
+P0021,Product 021,Software,Plus,385.19,714.91
+P0022,Product 022,Software,Premium,366.64,709.53
+P0023,Product 023,Electronics,Plus,108.92,209.0
+P0024,Product 024,Accessories,Plus,242.29,337.43
+P0025,Product 025,Home,Premium,55.72,117.68
+P0026,Product 026,Electronics,Premium,360.25,560.61
+P0027,Product 027,Electronics,Core,398.3,517.45
+P0028,Product 028,Software,Core,447.61,594.9
+P0029,Product 029,Accessories,Core,443.79,747.65
+P0030,Product 030,Electronics,Plus,174.24,224.42
+P0031,Product 031,Software,Pro,133.23,265.2
+P0032,Product 032,Accessories,Plus,449.12,930.82
+P0033,Product 033,Home,Core,79.84,100.81
+P0034,Product 034,Office,Core,37.2,75.13
+P0035,Product 035,Accessories,Pro,162.61,354.84
+P0036,Product 036,Accessories,Plus,382.07,488.61
+P0037,Product 037,Office,Core,349.55,677.68
+P0038,Product 038,Office,Pro,493.63,1085.56
+P0039,Product 039,Electronics,Pro,184.89,371.12
+P0040,Product 040,Office,Plus,143.72,248.65
+P0041,Product 041,Home,Premium,194.08,405.74
+P0042,Product 042,Home,Premium,392.87,755.31
+P0043,Product 043,Home,Core,113.44,173.32
+P0044,Product 044,Accessories,Premium,474.29,693.94
+P0045,Product 045,Home ,Core,260.17,451.89
+P0046,Product 046,Home,Plus,393.31,631.0
+P0047,Product 047,Electronics,Premium,415.01,648.66
+P0048,Product 048,Software,Premium,243.58,345.65
+P0049,Product 049,Electronics,Core,372.75,765.26
+P0050,Product 050,Home ,Core,187.43,359.82
+P0051,Product 051,Electronics,Core,406.98,636.82
+P0052,Product 052,Accessories,Plus,413.36,610.03
+P0053,Product 053,Home,Plus,286.57,393.1
+P0054,Product 054,Home,Plus,115.33,156.49
+P0055,Product 055,Software,Plus,485.35,895.08
+P0056,Product 056,Accessories,Pro,473.91,641.38
+P0057,Product 057,Office,Premium,312.95,676.66
+P0058,Product 058,Office,Pro,492.07,745.57
+P0059,Product 059,Software,Plus,255.38,325.49
+P0060,Product 060,Software,Pro,192.74,397.54
+P0061,Product 061,Accessories,Pro,234.57,375.13
+P0062,Product 062,Accessories,Premium,30.59,48.2
+P0063,Product 063,Software ,Premium,278.17,379.06
+P0064,Product 064,Software,Plus,335.79,630.41
+P0065,Product 065,Electronics,Premium,61.88,98.44
+P0066,Product 066,Software ,Premium,133.75,271.76
+P0067,Product 067,Accessories,Core,362.82,670.89
+P0068,Product 068,Office,Pro,398.45,831.13
+P0069,Product 069,Home ,Core,493.05,907.92
+P0070,Product 070,Home,Plus,132.59,263.9
+P0071,Product 071,Accessories ,Core,421.99,806.72
+P0072,Product 072,Accessories,Plus,92.67,156.56
+P0073,Product 073,Electronics,Pro,72.39,137.85
+P0074,Product 074,Office,Plus,366.77,689.69
+P0075,Product 075,Electronics,Core,227.37,285.66
+P0076,Product 076,Office,Plus,398.61,762.82
+P0077,Product 077,Office,Pro,147.02,220.39
+P0078,Product 078,Accessories,Premium,112.89,199.22
+P0079,Product 079,Electronics,Core,278.01,376.92
+P0080,Product 080,Electronics,Plus,64.73,82.33
+P0081,Product 081,Home,Core,145.14,183.51
+P0082,Product 082,Office,Core,89.79,125.73
+P0083,Product 083,Software ,Core,165.46,209.95
+P0084,Product 084,Accessories,Premium,384.63,529.17
+P0085,Product 085,Accessories,Premium,67.41,120.07
+P0086,Product 086,Home,Pro,309.04,503.82
+P0087,Product 087,Electronics ,Plus,295.7,645.13
+P0088,Product 088,Software,Premium,272.76,550.5
+P0089,Product 089,Office,Plus,246.25,342.15
+P0090,Product 090,Electronics,Pro,334.62,550.77
+P0091,Product 091,Office,Pro,427.09,708.72
+P0092,Product 092,Accessories,Pro,87.72,139.83
+P0093,Product 093,Home,Plus,408.55,703.04
+P0094,Product 094,Electronics,Plus,38.25,72.15
+P0095,Product 095,Office ,Plus,245.21,455.81
+P0096,Product 096,Electronics,Pro,259.64,412.63
+P0097,Product 097,Home,Pro,105.21,201.98
+P0098,Product 098,Accessories,Plus,52.12,79.48
+P0099,Product 099,Software,Pro,44.86,91.68
+P0100,Product 100,Home,Core,26.32,57.01
+P0101,Product 101,Electronics,Plus,290.21,444.02
+P0102,Product 102,Office,Premium,84.49,168.6
+P0103,Product 103,Home,Pro,405.88,821.0
+P0104,Product 104,Software,Pro,450.28,772.78
+P0105,Product 105,Accessories,Premium,151.86,202.48
+P0106,Product 106,Home,Pro,88.92,177.56
+P0107,Product 107,Accessories,Pro,209.53,343.02
+P0108,Product 108,Home ,Plus,441.73,639.48
+P0109,Product 109,Office,Premium,204.71,377.75
+P0110,Product 110,Software,Pro,61.3,102.07
+P0111,Product 111,Electronics,Pro,492.46,656.54
+P0112,Product 112,Home,Core,253.84,554.51
+P0113,Product 113,Software,Premium,176.45,261.57
+P0114,Product 114,Office,Plus,447.66,776.88
+P0115,Product 115,Home,Plus,464.28,874.67
+P0116,Product 116,Electronics,Core,252.43,343.14
+P0117,Product 117,Home,Core,158.9,310.24
+P0118,Product 118,Office,Core,245.46,458.0
+P0119,Product 119,Home,Core,115.89,199.22
+P0120,Product 120,Home ,Core,243.29,426.22
